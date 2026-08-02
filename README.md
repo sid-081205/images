@@ -1,3 +1,3 @@
 # images
 
-Workspace repo for Staged image generation agents.
+image generation projects - nothing special
